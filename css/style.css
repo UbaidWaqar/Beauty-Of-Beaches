@@ -1,0 +1,2625 @@
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Aguafina+Script&family=Pinyon+Script&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+
+/* ==============================
+   NAVBAR SECTION
+============================== */
+
+.navbar {
+    /* background-color: #073B4C; */
+    /* background-color: rgb(0,35,50); */
+    background-color: rgb(0, 172, 246);
+    min-height: 60px;
+    padding-left: 20px;
+    padding-right: 15px;
+}
+
+.logo {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.logo span {
+    color: rgb(0, 48, 70);
+}
+
+.navbar-toggler {
+    border: 2px solid white;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.nav-item a {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.nav-item a:hover {
+    /* color: #43D9C8; */
+    /* color: 	rgb(0,21,30) ; */
+    color: rgb(0, 48, 70);
+    transform: translateY(-3px);
+}
+
+.nav-item a:focus {
+    color: white;
+}
+
+/* Dropdown Text */
+.dropdown-menu .dropdown-item {
+    color: rgb(0, 48, 70);
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.dropdown-menu .dropdown-item:hover {
+    background-color: rgb(0, 172, 246);
+    color: rgb(0, 48, 70) !important;
+    padding-left: 23px;
+}
+
+.ddtxt {
+    color: white !important;
+}
+
+.ddtxt:hover {
+    color: rgb(0, 48, 70) !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:active {
+    color: #43D9C8 !important;
+}
+
+/* VISITOR COUNTER */
+.visitor-counter {
+    display: inline-flex !important;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin-right: 1px;
+}
+
+#visitorCount {
+    background: #00b4d8;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+/* ==============================
+   HERO CAROUSEL SECTION
+============================== */
+
+.swiper {
+    width: 100%;
+    height: 85vh;
+    margin-top: 0;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+    background: #073B4C;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-1 {
+    background: url("../images/crousel 1.png") center / cover no-repeat;
+}
+
+.slide-2 {
+    background: url("../images/crousel2.jpg") center / cover no-repeat;
+}
+
+.slide-3 {
+    background: url("../images/crousel 3.jpg") center / cover no-repeat;
+}
+
+.slide-4 {
+    background: url("../images/crousel 4.png") center / cover no-repeat;
+}
+
+.slide-5 {
+    background: url("../images/crousel 5.png") center / cover no-repeat;
+}
+
+
+
+/* ==============================
+   HERO CONTENT
+============================== */
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #f0fbff;
+}
+
+/* Hero Main Heading */
+
+.hero-content .section-title {
+    font-size: 55px;
+    font-weight: 800;
+    color: rgb(0, 48, 70) !important;
+    text-align: center;
+    line-height: 1.25;
+    letter-spacing: 1.5px;
+    text-transform: capitalize;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 2px 4px 10px rgba(0, 35, 55, 0.6);
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Ocean Gradient Text */
+
+.ocean-text {
+    background: linear-gradient(90deg,
+            #7fffd4,
+            #00c9db,
+            #b8f3ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-style: italic;
+    font-weight: 700;
+    font-family: Georgia, serif;
+}
+
+/* Hero Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==============================
+   COMMON SECTION TITLE
+============================== */
+
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: rgb(0, 48, 70) !important;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 40px 0 30px;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 2px 3px 5px rgba(0, 105, 120, 0.15);
+}
+
+/* Underline Effect */
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(to right,
+            #22a6c0,
+            #012229,
+            #010a0c);
+    margin: 12px auto 0;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.section-title:hover::after {
+    width: 150px;
+}
+
+/* Hero Heading: Remove Section Underline */
+
+.hero-content .section-title::after {
+    display: none;
+}
+
+
+/* ==============================
+   FAMOUS BEACHES SECTION
+============================== */
+
+.beach-card {
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.beach-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.beach-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ==============================
+   BEACH ZONES SECTION
+============================== */
+
+.zone-card {
+    height: 100%;
+    padding: 35px 15px;
+    border-radius: 15px;
+    background-color: rgb(0, 172, 246);
+    color: white;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.zone-card:hover {
+    background: #010a0c;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.zone-card a {
+    color: white;
+    text-decoration: none;
+}
+
+.zone-card .btn {
+    margin-top: 8px;
+}
+
+
+/* ==============================
+   TRAVEL ADVERTISEMENT SECTION
+============================== */
+
+.ad-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background-color: rgb(0, 172, 246);
+    color: white;
+    width: 100%;
+    max-width: 450px;
+    border: none;
+}
+
+.ad-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55) !important;
+
+}
+
+.ad-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.offer-badge {
+    z-index: 2;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.my-btn {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    width: 70%;
+}
+
+.my-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+/* ==============================
+   CUSTOM BUTTONS
+============================== */
+
+.custom-btn {
+    padding: 10px 15px;
+
+    border-radius: 10px;
+    background-color: rgb(0, 172, 246);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+    background: rgb(0, 48, 70);
+    color: white;
+}
+
+
+/* ===========================
+
+    ZONE PAGES CSS  
+    
+   =========================== */
+
+
+/* ===============
+     East Page
+   =============== */
+
+.east-hero {
+    height: 90vh;
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0, 20, 30, .75), rgba(0, 20, 30, .1)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-tag {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #75e3dc;
+}
+
+.east-hero h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 25px 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.east-hero span {
+    color: rgb(0, 172, 246);
+}
+
+.east-hero p {
+    max-width: 480px;
+    line-height: 1.8;
+    color: #e1eeee;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: rgb(0, 172, 246);
+    border: 2px solid white;
+    color: white;
+    padding: 15px 10px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 10px;
+    transition: .3s;
+
+}
+
+.hero-btn:hover {
+    background-color: rgb(0, 48, 70);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* INTRO */
+
+.intro-section {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.intro-small,
+.experience-tag,
+.gallery-heading span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+    font-weight: bold;
+}
+
+.intro-section h2 {
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 25px;
+}
+
+.intro-section h2 span,
+.experience-section h2 span {
+    color: rgb(0, 172, 246);
+}
+
+.intro-section p {
+    color: #71858a;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* DESTINATIONS */
+
+.destination-section {
+    background: #f1f7f6;
+    padding: 100px 0;
+}
+
+.destination-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.destination-heading span {
+    color: rgb(0, 172, 246);
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.destination-heading h2 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.destination-heading p {
+    color: #71858a;
+}
+
+.destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    border-radius: 20px;
+}
+
+.large-card {
+    height: 420px;
+}
+
+.small-card {
+    height: 320px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+    border-radius: 20px;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.destination-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 30px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .75));
+}
+
+.destination-overlay span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgb(0, 172, 246);
+}
+
+.destination-overlay h3 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.destination-overlay a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* EXPERIENCE */
+
+.experience-section {
+    padding: 110px 0;
+}
+
+.experience-image {
+    height: 520px;
+    overflow: hidden;
+}
+
+.experience-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+.experience-section h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    margin: 25px 0;
+}
+
+.experience-section p {
+    color: #71858a;
+    line-height: 1.9;
+}
+
+.experience-list {
+    margin-top: 35px;
+}
+
+.experience-list div {
+    padding: 17px 0;
+    border-bottom: 1px solid #dce8e6;
+    color: rgb(0, 172, 246);
+    font-size: 13px;
+}
+
+.experience-list span {
+    color: #123b46;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    padding-top: 80px;
+    padding-bottom: 100px;
+}
+
+.gallery-heading {
+    margin-bottom: 40px;
+}
+
+.gallery-heading h2 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.gallery-section img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: .4s;
+    border-radius: 10px;
+}
+
+.gallery-section img:hover {
+    filter: brightness(.75);
+}
+
+/* CTA */
+
+.east-cta {
+    padding: 100px 20px;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 30, 40, .65), rgba(0, 30, 40, .65)),
+        url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.east-cta span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+}
+
+.east-cta h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: bold;
+    margin-top: 25px;
+}
+.east-cta h2 span{
+    color: rgb(0, 172, 246);
+     font-size: clamp(40px, 6vw, 65px);
+}
+
+
+/* ================
+      West Page   
+   ================  */
+
+.west-hero {
+    min-height: 620px;
+    height: 88vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(3, 27, 40, .85), rgba(3, 27, 40, .15)),
+        url("../images/west beach.jpg") center/cover no-repeat;
+}
+
+.west-hero-content {
+    max-width: 650px;
+}
+
+.west-label,
+.west-subtitle {
+    color: rgb(0, 172, 246);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.west-hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 25px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.west-hero h1 span {
+    color: rgb(0, 172, 246);
+}
+
+.west-hero p {
+    max-width: 500px;
+    color: #e3eeee;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.west-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: rgb(0, 172, 246);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: .3s;
+}
+
+.west-btn:hover {
+    background:rgb(0, 48, 70);;
+
+    color: white;
+    transform: translateY(-4px);
+}
+
+.west-hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d7eeee;
+}
+
+
+/* INTRODUCTION */
+
+.west-intro {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.west-intro h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    color: #073b4c;
+    margin-top: 20px;
+}
+
+.west-intro h2 span {
+    color: rgb(0, 172, 246);
+}
+
+.west-intro p {
+    color: #71828a;
+    line-height: 2;
+    font-size: 15px;
+}
+
+
+/* DESTINATIONS */
+
+.west-destinations {
+    padding: 90px 0;
+    background: #f3f8f8;
+}
+
+.west-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.west-heading span {
+    color: rgb(0, 172, 246);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.west-heading h2 {
+    color: #073b4c;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.west-heading p {
+    color: #788a91;
+    font-size: 14px;
+}
+
+
+/* BEACH CARDS */
+
+.west-card {
+    height: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 40, 55, .07);
+    transition: .4s ease;
+}
+
+.west-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 40, 55, .15);
+}
+
+.west-card-img {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.west-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.west-card-img span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+   background-color:rgb(0, 48, 70);
+    color: white;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.west-card-body {
+    padding: 25px;
+}
+
+.west-card-body h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #00c9db;
+    margin-bottom: 7px;
+}
+
+.west-card-body>p {
+    color: black !important;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.west-line {
+    width: 45px;
+    height: 3px;
+    background: #20bbae;
+    margin: 18px 0;
+}
+
+.west-card-body .west-description {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #71828a;
+    margin-bottom: 0;
+}
+
+
+/* EXPERIENCE */
+
+.west-experience {
+    padding: 100px 0;
+    background: white;
+}
+
+.west-experience-img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.west-experience h2 {
+    font-size: clamp(35px, 5vw, 52px);
+    color: #073b4c;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.west-experience h2 span {
+    color: rgb(0, 172, 246);
+}
+
+.west-experience p {
+    color: #71828a;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.west-features {
+    margin-top: 30px;
+}
+
+.west-features div {
+    padding: 15px 0;
+    border-bottom: 1px solid #e5eeee;
+    color: rgb(0, 172, 246);
+    font-weight: 700;
+}
+
+.west-features span {
+    color: #073b4c;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+
+/* GALLERY */
+
+.west-gallery {
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.west-gallery img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: .4s;
+}
+
+.west-gallery img:hover {
+    transform: scale(1.02);
+    filter: brightness(.85);
+}
+
+
+/* LAST SECTION */
+
+.west-last {
+    padding: 100px 15px;
+    color: white;
+    background:
+        linear-gradient(rgba(3, 30, 43, .8), rgba(3, 30, 43, .8)),
+        url("../images/west beach.jpg") center/cover no-repeat;
+}
+
+.west-last span {
+    color: rgb(0, 172, 246);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.west-last h2 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+.west-last h2  span{
+    color: rgb(0, 172, 246);
+       font-size: clamp(38px, 6vw, 65px);
+}
+
+/* ==============================
+   NORTH Page
+============================== */
+
+.north-hero {
+    height: 90vh;
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0, 20, 30, .75), rgba(0, 20, 30, .1)),
+        url("../images/north img1.jpg") center/cover no-repeat;
+}
+
+.north-hero-tag {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: rgb(0, 172, 246);
+}
+
+.north-hero h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.north-hero span {
+    color: rgb(0, 172, 246);
+}
+
+.north-hero p {
+    max-width: 480px;
+    line-height: 1.8;
+    color: #e1eeee;
+}
+
+.north-hero-btn {
+    display: inline-block;
+    background: rgb(0, 172, 246);
+    color: white;
+    padding: 15px 10px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.north-hero-btn:hover {
+    background:rgb(0, 48, 70) ;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.north-hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   NORTH INTRO SECTION
+============================== */
+
+.north-intro {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.north-intro-small {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+    font-weight: bold;
+}
+
+.north-intro h2 {
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 25px;
+    color: #123b46;
+}
+
+.north-intro h2 span {
+    color: rgb(0, 172, 246);
+}
+
+.north-intro p {
+    color: #71858a;
+    line-height: 2;
+    font-size: 16px;
+}
+
+
+/* ==============================
+   NORTH DESTINATIONS SECTION
+============================== */
+
+.north-destination-section {
+    background: #f1f7f6;
+    padding: 100px 0;
+}
+
+.north-destination-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.north-destination-heading span {
+    color: rgb(0, 172, 246);
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.north-destination-heading h2 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.north-destination-heading p {
+    color: #71858a;
+}
+
+.north-destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.north-large-card {
+    height: 420px;
+}
+
+.north-small-card {
+    height: 320px;
+}
+
+.north-destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.north-destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.north-destination-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 30px;
+    color: white;
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, .75));
+}
+
+.north-destination-overlay span {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: rgb(0, 172, 246);
+}
+
+.north-destination-overlay h3 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.north-destination-overlay a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.north-destination-overlay a:hover {
+    color: #80e6df;
+    transform: translateX(5px);
+}
+
+
+/* ==============================
+   NORTH EXPERIENCE SECTION
+============================== */
+
+.north-experience-section {
+    padding: 110px 0;
+}
+
+.north-experience-image {
+    height: 520px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.north-experience-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.north-experience-image:hover img {
+    transform: scale(1.04);
+}
+
+.north-experience-tag {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+    font-weight: bold;
+}
+
+.north-experience-section h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    margin: 25px 0;
+    color: #123b46;
+}
+
+.north-experience-section h2 span {
+    color:rgb(0, 172, 246);
+}
+
+.north-experience-section p {
+    color: #71858a;
+    line-height: 1.9;
+}
+
+.north-experience-list {
+    margin-top: 35px;
+}
+
+.north-experience-list div {
+    padding: 17px 0;
+    border-bottom: 1px solid #dce8e6;
+    color: rgb(0, 172, 246);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.north-experience-list span {
+    color: #123b46;
+    margin-left: 25px;
+}
+
+
+/* ==============================
+   NORTH GALLERY SECTION
+============================== */
+
+.north-gallery-section {
+    padding-top: 80px;
+    padding-bottom: 100px;
+}
+
+.north-gallery-heading {
+    margin-bottom: 40px;
+}
+
+.north-gallery-heading span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+    font-weight: bold;
+}
+
+.north-gallery-heading h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: bold;
+    margin-top: 15px;
+    color: #123b46;
+}
+
+.north-gallery-section img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: .4s;
+    border-radius: 10px;
+}
+
+.north-gallery-section img:hover {
+    filter: brightness(.75);
+    transform: scale(1.02);
+}
+
+
+/* ==============================
+   NORTH CTA SECTION
+============================== */
+
+.north-cta {
+    padding: 100px 20px;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 30, 40, .65),
+            rgba(0, 30, 40, .65)),
+        url("../images/north img 2.jpg") center/cover no-repeat;
+}
+
+.north-cta span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: rgb(0, 172, 246);
+}
+
+.north-cta h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: bold;
+    margin-top: 25px;
+    line-height: 1.2;
+}
+
+.north-cta-btn {
+    display: inline-block;
+    background: rgb(0, 172, 246);
+    color: white;
+    padding: 15px 10px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 25px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.north-cta-btn:hover {
+    background-color: rgb(0, 48, 70);;
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* ===============
+     SOUTH Page 
+   =============== */
+
+.south-hero {
+    min-height: 90vh;
+    background: url("../images/south\ img.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+}
+
+.south-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, .7), transparent);
+}
+
+.south-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.south-tag,
+.south-intro-text span,
+.south-heading span,
+.south-experience span {
+    letter-spacing: 4px;
+    font-size: 12   px;
+    color: rgb(0, 172, 246);
+    font-weight: 700;
+}
+
+.south-content h1 {
+    font-size: clamp(45px, 6vw, 82px);
+    line-height: 1.08;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.south-content span {
+    color: rgb(0, 172, 246);
+}
+
+.south-content p {
+    max-width: 480px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #eee;
+}
+
+.south-content a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: rgb(0, 172, 246);
+    color: #062d32;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+    border-radius: 10px;
+}
+
+.south-content a:hover {
+    background: rgb(0, 48, 70);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.south-scroll {
+    position: absolute;
+    bottom: 35px;
+    right: 10%;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.south-btn{
+    background-color: rgb(0, 172, 246);
+}
+
+/* INTRODUCTION */
+
+.south-intro {
+    padding: 100px 10%;
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    background: #f4faf8;
+}
+
+.south-intro-text h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    color: #123b40;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.south-intro-text h2 span {
+    font-size: 2.7rem;
+}
+
+.south-intro p {
+    color: #667779;
+    line-height: 2;
+    font-size: 16px;
+}
+
+
+/* DESTINATIONS */
+
+.south-destinations {
+    padding: 100px 10%;
+    background: #fff;
+}
+
+.south-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.south-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 25px;
+}
+
+.south-card {
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+}
+
+.south-card-large {
+    grid-row: span 2;
+    height: 725px;
+}
+
+.south-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.south-card:hover img {
+    transform: scale(1.08);
+}
+
+.south-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .8));
+}
+
+.south-card-content {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 30px;
+    color: white;
+}
+
+.south-card-content span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: rgb(0, 172, 246);
+}
+
+.south-card-content h3 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.south-card-content p {
+    font-size: 13px;
+    color: #eee;
+}
+
+
+/* EXPERIENCE */
+
+.south-experience {
+    min-height: 450px;
+    background: linear-gradient(rgba(0, 35, 40, .55), rgba(0, 35, 40, .65)),
+        url("../images/south img\ 6.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+}
+
+.south-experience h2 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.south-experience p {
+    max-width: 500px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+
+
+/* ==============================
+   GALLERY SECTION
+============================== */
+
+
+
+.gallery-card {
+    height: 100%;
+    border: 1px solid #e8eef1;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ffffff;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35) !important;
+    border-color: #b9dce5;
+}
+
+.gallery-image-wrap {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.gallery-img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0 !important;
+}
+
+/* 
+.gallery-card:hover .gallery-img {
+    transform: scale(1.08);
+} */
+
+.gallery-card .card-body {
+    padding: 24px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.gallery-card h5 {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #183746;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.gallery-card:hover h5 {
+    color: rgb(0, 172, 246);
+}
+
+.gallery-card p {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.gallery-card .gallery-link {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    opacity: 1;
+    margin-top: auto;
+    padding-bottom: 5px;
+    text-decoration: none;
+    color: #010a0c;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.gallery-card .gallery-link:hover {
+     color: rgb(0, 172, 246);
+    transform: translateX(5px);
+}
+
+.gallery-link span {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+
+/* =================
+
+    CONTACT US PAGE
+
+   ================= */
+
+.about-section {
+    background: #f5f8fa;
+    border: 1px solid #e5e9ec;
+    transition: 0.3s ease;
+}
+
+.about-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.46);
+}
+
+.about-section h3 {
+    color: #123047;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-section hr {
+    border-color: #cbd5dc;
+    margin: 18px 0;
+}
+
+.about-section h5 {
+    color: #123047;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+/* Contact Form */
+
+form.p-4.border {
+    background: #ffffff;
+    border: 1px solid #e5e9ec !important;
+    border-radius: 12px !important;
+    transition: 0.3s ease;
+}
+
+form.p-4.border:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.46) !important;
+}
+
+form h3 {
+    color: #123047;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+form .form-label {
+    color: #263746;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+form .form-control {
+    padding: 12px 14px;
+    border: 1px solid #d5dde3;
+    border-radius: 7px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+form .form-control:focus {
+    border-color: #168b91;
+    box-shadow: 0 0 0 3px rgba(22, 139, 145, 0.12);
+}
+
+form textarea.form-control {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Contact Button */
+
+form .custom-btn {
+    padding: 12px 28px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+form .custom-btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =================
+
+    About Page 
+    
+   ================ */
+
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-section {
+    padding: 80px 0;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.about-img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.about-img:hover {
+    transform: scale(1.02);
+}
+
+.about-section h6 {
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-title {
+    color: #123c46;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-section .about-title {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    color: black !important;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   MISSION & VISION
+============================== */
+
+.bg-light {
+    background-color: #f4f9f9 !important;
+    border-radius: 10px;
+}
+
+.about-card {
+    padding: 35px 28px;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.about-card .about-title {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.about-icon {
+    width: 65px;
+    height: 65px;
+    background: #e1f5f2;
+    color: #159b91;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 22px;
+    transition: 0.3s ease;
+}
+
+.about-card:hover .about-icon {
+    background: #159b91;
+    color: #ffffff;
+}
+
+
+/* ==============================
+   EXPLORE BEACH ZONES
+============================== */
+
+.zone-card {
+    position: relative;
+    height: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+.zone-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.zone-card:hover img {
+    transform: scale(1.1);
+}
+
+.zone-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(0, 35, 45, 0.85),
+            transparent);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.zone-overlay h4 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.zone-card:hover .zone-overlay {
+    background: linear-gradient(to top,
+            rgba(0, 100, 110, 0.9),
+            rgba(0, 0, 0, 0.1));
+}
+
+
+/* ==============================
+   WHY CHOOSE US
+============================== */
+
+.about-card .about-text {
+    font-size: 14px;
+}
+
+.about-card h5.about-title {
+    font-size: 19px;
+}
+
+
+/* ==============================
+   CTA SECTION
+============================== */
+
+.about-cta {
+    padding: 85px 20px;
+    text-align: center;
+    background-color: rgb(0, 172, 246);
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+.about-cta h2 {
+    font-size: 34px;
+    color: #ffffff;
+}
+
+.about-cta p {
+    font-size: 16px;
+    color: #e2f4f3;
+    line-height: 1.8;
+}
+
+.about-cta .hero-btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #087f8c;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.about-cta .hero-btn:hover {
+    background: rgb(0, 48, 70);
+    ;
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+
+/* ==============================
+   SITEMAP HERO SECTION
+================================ */
+
+.sitemap-hero {
+    position: relative;
+    background: linear-gradient(rgba(3, 35, 48, 0.75),
+            rgba(3, 35, 48, 0.75)),
+        url("../images/beach-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+    color: white;
+}
+
+.sitemap-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.sitemap-tag {
+    display: inline-block;
+    color: rgb(0, 48, 70);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.sitemap-hero h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.sitemap-hero h1 span {
+    color: rgb(0, 172, 246);
+}
+
+.sitemap-hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e0eeee;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: rgb(0, 48, 70);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.explore-btn i {
+    margin-left: 8px;
+}
+
+.explore-btn:hover {
+    background-color: rgb(0, 172, 246);
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* ==============================
+   SITEMAP SECTION
+================================ */
+
+.sitemap-section {
+    background: #f3f9fa;
+    padding: 90px 0;
+}
+
+.sitemap-heading {
+    margin-bottom: 55px;
+}
+
+.sitemap-heading span {
+    color: rgb(0, 48, 70);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.sitemap-heading h2 {
+    color: #063b46;
+    font-size: 38px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.sitemap-heading h2 span {
+    color: rgb(0, 172, 246);
+    letter-spacing: 0;
+    font-size: inherit;
+}
+
+.sitemap-heading p {
+    color: black !important;
+}
+
+
+/* ==============================
+   ROOT WEBSITE BOX
+================================ */
+
+.sitemap-root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: fit-content;
+    margin: auto;
+    padding: 20px 35px;
+    background-color: rgb(0, 172, 246);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(3, 59, 70, 0.18);
+}
+
+.root-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #18a6a5;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.sitemap-root h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sitemap-root p {
+    color: black;
+    font-size: 13px;
+    margin: 5px 0 0;
+    text-align: center;
+}
+
+
+/* CONNECTOR */
+
+.sitemap-connector {
+    width: 2px;
+    height: 45px;
+    background: #18a6a5;
+    margin: auto;
+}
+
+
+/* ==============================
+   SITEMAP CARDS
+================================ */
+
+.sitemap-card {
+    height: 100%;
+    background: white;
+    padding: 32px 27px;
+    border-radius: 15px;
+    border: 1px solid #e3eeee;
+    box-shadow: 0 8px 25px rgba(0, 50, 60, 0.06);
+    transition: all 0.35s ease;
+}
+
+.sitemap-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 50, 60, 0.55);
+
+}
+
+.featured-card {
+    background-color: rgb(0, 172, 246);
+    color: #010a0c;
+    border: none;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+/*  */
+
+.sitemap-card:hover .card-icon {
+    background: #159e9e;
+    color: white;
+}
+
+.featured-card .card-icon {
+    background: #18a6a5;
+    color: white;
+}
+
+.card-number {
+    font-size: 35px;
+    font-weight: 800;
+    color: #d9eeee;
+}
+
+.featured-card .card-number {
+    color: #4e777b;
+}
+
+.sitemap-card h4 {
+    color: #063b46;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.featured-card h4 {
+    color: black;
+}
+
+.sitemap-card>p {
+    color: black;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.featured-card>p {
+    color: black;
+}
+
+
+/* ==============================
+   SITEMAP LINKS
+================================ */
+
+.sitemap-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    color: #010a0c;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #edf1f1;
+    transition: 0.3s ease;
+}
+
+.sitemap-links a:last-child {
+    border-bottom: none;
+}
+
+.sitemap-links a i:first-child {
+    color: #010a0c;
+    font-size: 15px;
+    width: 18px;
+}
+
+.sitemap-links a i:last-child {
+    margin-left: auto;
+    font-size: 12px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.sitemap-links a:hover {
+    padding-left: 7px;
+}
+
+.sitemap-links a:hover i:last-child {
+    opacity: 1;
+}
+
+.featured-card .sitemap-links a {
+    color: #010a0c;
+    border-bottom-color: #28545a;
+}
+
+.featured-card .sitemap-links a:hover {
+    color: white;
+}
+
+.featured-card .sitemap-links a i:first-child {
+    color: #45d6cc;
+}
+
+
+/* ==============================
+   BOTTOM CTA
+================================ */
+
+.sitemap-bottom {
+    margin-top: 80px;
+    padding: 55px 20px;
+    background-color: rgb(0, 172, 246);
+    border-radius: 18px;
+    color: white;
+}
+
+.bottom-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    color: #55e0d5;
+    font-size: 27px;
+}
+
+.sitemap-bottom h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.sitemap-bottom p {
+    color: white !important;
+    line-height: 1.7;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 28px;
+    background: white;
+    color: #087e83;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background-color: rgb(0, 48, 70);
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+
+
+/* ==============
+
+   FeedBack Section
+
+   =============== */
+
+
+.text-center p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: #c5d3d8;
+    letter-spacing: 0.4px;
+}
+
+
+.feedback-section {
+    background: #f4fbfa;
+    padding: 75px 15px;
+}
+
+.feedback-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.feedback-header h1 {
+    color: #010a0c;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.feedback-header h1 span {
+    color: rgb(0, 172, 246);
+}
+
+.feedback-header p {
+    color: #777;
+    margin-top: 12px;
+}
+
+.feedback-wrapper {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(7, 59, 76, 0.10);
+}
+
+.feedback-info {
+    background-color: rgb(0, 172, 246);
+    color: white;
+    padding: 45px 35px;
+    height: 100%;
+}
+
+.feedback-info h2 {
+    font-weight: 800;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.feedback-info p {
+    color: white !important;
+    line-height: 1.8;
+}
+
+.feedback-info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.feedback-info-item i {
+    color: #43D9C8;
+    font-size: 25px;
+}
+
+.feedback-form {
+    padding: 40px 35px;
+
+}
+
+.feedback-form h3 {
+    color: #073B4C;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.feedback-form label {
+    color: #073B4C;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.feedback-form .form-control,
+.feedback-form .form-select {
+    padding: 13px 15px;
+    border: 1px solid #dce9e8;
+    border-radius: 10px;
+    background: #fafffe;
+    box-shadow: none;
+}
+
+.feedback-form .form-control:focus,
+.feedback-form .form-select:focus {
+    border-color: rgb(0, 48, 70);
+    box-shadow: 0 0 0 3px rgba(67, 217, 200, .12);
+}
+
+.feedback-form textarea {
+    resize: none;
+}
+
+.rating-box {
+    margin-bottom: 25px;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.rating-stars i {
+    font-size: 28px;
+    color: #f5b942;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.rating-stars i:hover {
+    transform: scale(1.2);
+}
+
+.feedback-submit-btn {
+    background-color: rgb(0, 172, 246);
+    color: #fff;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.3px;
+}
+
+.feedback-submit-btn:hover {
+    background: #010a0c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.feedback-submit-btn:active {
+    transform: translateY(0);
+}
+
+.feedback-bottom {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 13px;
+}
+
+
+
+/* ==============================
+   FOOTER SECTION
+   ============================== */
+/* Footer Typography */
+
+
+.footer {
+    background-color: rgb(0, 172, 246);
+    color: white;
+}
+
+
+.myfoot {
+    font-family: 'Poppins', sans-serif;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+.myfoot h3 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.myfoot h5 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.myfoot p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: white;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.myfoot ul li {
+    margin-bottom: 7px;
+}
+
+.myfoot ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 700px;
+    transition: 0.3s ease;
+}
+
+.myfoot ul li a:hover {
+    color: #010a0c;
+    padding-left: 5px;
+    transform: translateX(-5px);
+}
+
+
+/* DATE TIME DAY DESIGN */
+
+.bb-info-ticker {
+    width: 100%;
+    min-height: 20px;
+    background-color: rgb(0, 172, 246);
+    color: #ffffff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 5px 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.ticker-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    animation: tickerMove 25s linear infinite;
+}
+
+@keyframes tickerMove {
+    from {
+        transform: translateX(100vw);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.ticker-content:hover {
+    animation-play-state: paused;
+}
+
+#bbDateTime {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.separator {
+    color: #80e5d8;
+    font-weight: bold;
+}
+
+#bbLocation {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#bbLocationButton {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+   padding: 3px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#bbLocationButton:hover {
+    background-color: white;
+    color: black;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beautiful Beaches | Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar navbar-expand-lg" id="my-navbar">
+        </nav>
+    </header>
+
+
+    <!-- Main Section -->
+
+    <main>
+
+        <!-- Hero Carousel -->
+        <section class="hero-section">
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slide-1"></div>
+                    <div class="swiper-slide slide-2"></div>
+                    <div class="swiper-slide slide-3"></div>
+                    <div class="swiper-slide slide-4"></div>
+                    <div class="swiper-slide slide-5"></div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+            </div>
+
+        </section>
+
+
+        <!-- Famous Beaches Section -->
+        <section id="famous-beaches" class="py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Explore Famous Beaches</h2>
+                    <p class="text-secondary">
+                        Discover some of the world's most beautiful beaches.
+                    </p>
+                </div>
+
+                <!-- Beaches  -->
+                <div class="row g-4" id="my_beaches">
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Beach Zones Section -->
+        <section id="zones" class="py-5 bg-light">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Explore Beaches By Zones</h2>
+
+                    <p class="text-secondary">
+                        Choose your favourite beach zone.
+                    </p>
+                </div>
+
+                <!-- Zone Cards -->
+                <div class="row g-4" id="zonecards">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Travel Advertisements Section -->
+        <section id="travel-ads" class="py-5 bg-light">
+
+            <div class="container">
+
+                <div class="text-center mb-4">
+                    <h2 class="section-title  fw-bold ">Travel With Comfort</h2>
+
+                    <p class="text-secondary">
+                        Choose your travel service to reach your destination.
+                    </p>
+                </div>
+
+                <!-- Ad Card -->
+
+                <div class="row g-4 justify-content-center" id="busCard">
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section Start -->
+
+    <footer class="footer py-4" id="my-footer">
+    </footer>
+
+    <!-- Footer Section End -->
+
+    <!-- Bottom Information Ticker -->
+
+    <div id="bbInfoTicker">
+
+    </div>
+
+
+    <!-- Custom JavaScript -->
+
+    <script src="Java Script/navbar.js"></script>
+
+    <script src="Java Script/zonecards.js"></script>
+
+    <script src="Java Script/Advertisment.js"></script>
+
+    <script src="Java Script/footer.js"></script>
+
+    <script src="Java Script/indexBeaches.js "></script>
+
+    <script src="Java Script/functionality.js"></script>
+
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Java Script/functionality.js"></script>
+
+    <!-- Swiper JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        const swiper = new Swiper('.mySwiper', {
+            spaceBetween: 30,
+            centeredSlides: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+
+</body>
+
+</html>
